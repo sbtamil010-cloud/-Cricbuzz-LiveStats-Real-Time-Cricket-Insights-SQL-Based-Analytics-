@@ -1,0 +1,51 @@
+series_name,host_country,match_type,start_date,total_matches
+Series 1,New Zealand,Test,2024-05-15 00:00:00,4
+Series 2,New Zealand,T20I,2024-05-06 00:00:00,8
+Series 3,Afghanistan,T20I,2024-01-18 00:00:00,4
+Series 4,West Indies,Test,2024-12-09 00:00:00,4
+Series 5,Pakistan,Test,2024-09-07 00:00:00,4
+Series 6,Sri Lanka,Test,2024-09-10 00:00:00,9
+Series 7,England,ODI,2024-01-13 00:00:00,9
+Series 8,South Africa,ODI,2024-06-11 00:00:00,3
+Series 9,Pakistan,T20I,2024-10-29 00:00:00,8
+Series 10,New Zealand,Test,2024-04-23 00:00:00,4
+Series 11,Sri Lanka,T20I,2024-05-22 00:00:00,5
+Series 12,India,ODI,2024-02-25 00:00:00,6
+Series 13,Sri Lanka,Test,2024-12-21 00:00:00,7
+Series 14,Bangladesh,T20I,2024-02-13 00:00:00,5
+Series 15,Bangladesh,T20I,2024-11-25 00:00:00,6
+Series 16,West Indies,ODI,2024-03-06 00:00:00,8
+Series 17,Afghanistan,ODI,2024-12-19 00:00:00,5
+Series 18,England,ODI,2024-12-16 00:00:00,10
+Series 19,India,Test,2024-11-26 00:00:00,4
+Series 20,Australia,ODI,2024-03-16 00:00:00,2
+Series 21,South Africa,Test,2024-12-07 00:00:00,4
+Series 22,Sri Lanka,Test,2024-10-21 00:00:00,10
+Series 23,Sri Lanka,Test,2024-12-21 00:00:00,5
+Series 24,Bangladesh,ODI,2024-11-22 00:00:00,5
+Series 25,West Indies,T20I,2024-05-27 00:00:00,8
+Series 26,Bangladesh,ODI,2024-05-14 00:00:00,6
+Series 27,New Zealand,T20I,2024-07-01 00:00:00,3
+Series 28,Australia,Test,2024-04-21 00:00:00,7
+Series 29,New Zealand,ODI,2024-12-05 00:00:00,8
+Series 30,Afghanistan,T20I,2024-01-04 00:00:00,4
+Series 31,New Zealand,ODI,2024-12-03 00:00:00,8
+Series 32,India,T20I,2024-05-23 00:00:00,8
+Series 33,England,ODI,2024-03-26 00:00:00,5
+Series 34,New Zealand,T20I,2024-08-24 00:00:00,7
+Series 35,Pakistan,ODI,2024-08-07 00:00:00,5
+Series 36,England,Test,2024-01-16 00:00:00,4
+Series 37,New Zealand,Test,2024-11-02 00:00:00,10
+Series 38,Bangladesh,ODI,2024-06-19 00:00:00,10
+Series 39,West Indies,Test,2024-06-04 00:00:00,9
+Series 40,Pakistan,T20I,2024-04-28 00:00:00,3
+Series 41,South Africa,T20I,2024-09-08 00:00:00,3
+Series 42,New Zealand,ODI,2024-07-04 00:00:00,10
+Series 43,Australia,ODI,2024-01-07 00:00:00,4
+Series 44,South Africa,ODI,2024-01-13 00:00:00,2
+Series 45,Afghanistan,Test,2024-12-24 00:00:00,2
+Series 46,Bangladesh,Test,2024-12-20 00:00:00,9
+Series 47,Pakistan,T20I,2024-03-03 00:00:00,7
+Series 48,Pakistan,Test,2024-06-11 00:00:00,2
+Series 49,Bangladesh,Test,2024-07-27 00:00:00,3
+Series 50,New Zealand,Test,2024-08-05 00:00:00,2
